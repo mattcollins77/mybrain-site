@@ -3,16 +3,181 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MyBrain: Capture &amp; Plan</title>
+<title>MyBrain: Capture &amp; Plan, a planner and second brain for Mac, iPhone and iPad</title>
+<meta name="description" content="A daily planner joined to a second brain of plain Markdown notes. Capture a thought and it is sorted for you. Ask your notes a question and get the answer on your device. Mac, iPhone and iPad, one purchase, synced through your own iCloud.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
+<body class="home">
+<header class="wrap top">
   <div class="brand"><img src="icon.png" alt="">MyBrain: Capture &amp; Plan</div>
-  <h1>Say it once. It’s filed.</h1>
-  <p class="lead">A daily planner and a second brain in one app for iPhone, iPad and Mac. Speak or type a thought and MyBrain sorts it: tasks onto the right day, facts onto the right page, ideas under their project.</p>
-  <div class="card"><a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></div>
-  <footer>Manaba Ltd · <a href="mailto:mybrain@manaba.co.uk">mybrain@manaba.co.uk</a></footer>
+  <nav aria-label="Pages"><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+
+<main>
+  <section class="wrap hero" aria-labelledby="title">
+    <div>
+      <h1 id="title">Your planner and your second brain, in one app.</h1>
+      <p class="lead">Plan the day, keep a page for every person and project, and get a thought down in seconds. MyBrain sorts it for you: the task onto its day, the fact onto the right page.</p>
+      <p class="where">For <strong>Mac, iPhone and iPad</strong>. Your notes stay in step through your own iCloud, and <strong>one purchase covers all of them</strong>.</p>
+      <div class="cta">
+        <span class="soon"><span><small>Coming soon to the</small><b>App Store</b></span></span>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy policy</a>
+      </div>
+      <p class="new-note"><strong>New:</strong> ask your notes a question and get a short answer, worked out on your own device. <a href="#ask">Ask your brain</a></p>
+    </div>
+    <figure class="devices" style="margin:0">
+      <div class="mac"><img src="images/mac-today.jpg" width="1600" height="1159" alt="MyBrain on the Mac: Monday 7 December, with the sidebar of planner and brain screens, the day's events and tasks, and habits, journal and notes."></div>
+      <div class="phone"><img src="images/phone-receipt.jpg" width="644" height="1400" alt="MyBrain on iPhone: Monday's plan, with a capture just saved as the task Send Acme the quote, tomorrow at 10:00."></div>
+      <figcaption>The same notes on Mac and iPhone.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap part" aria-labelledby="capture">
+    <div class="split">
+      <div class="copy">
+        <h2 id="capture">Say it once. It&rsquo;s filed.</h2>
+        <p class="lead">Hold the button and talk, or type. One thought can hold several things, and MyBrain pulls them apart.</p>
+        <p class="said">&ldquo;<mark class="k-journal">Great meeting with Acme, they loved the ordering demo.</mark> <mark class="k-task">Send Sam the quote tomorrow at 10.</mark> <mark class="k-fact">Acme now want the new site live by March.</mark>&rdquo;</p>
+        <ul class="landed">
+          <li><span class="j">Journal</span><span>a line in today&rsquo;s journal</span></li>
+          <li><span class="t">Task</span><span>tomorrow at 10:00, in your planner</span></li>
+          <li><span class="f">Fact</span><span>on the Acme Bakery page, with today&rsquo;s date</span></li>
+        </ul>
+        <p>A receipt shows where each part went, and Undo takes it all back. Anything it isn&rsquo;t sure about waits in one Inbox with its best guess ready to tap. You can also share a link, some text or a photo of a whiteboard into it from any app.</p>
+      </div>
+      <figure class="shot pair">
+        <div class="phone-shot"><img src="images/phone-capture.jpg" width="644" height="1400" loading="lazy" alt="Capturing on iPhone: a typed thought, with a Hold to speak button and a Capture button."></div>
+        <div class="frame mac-shot"><img src="images/mac-receipt.jpg" width="1600" height="1159" loading="lazy" alt="On the Mac, a receipt for one capture: a journal line, the task Send Sam the quote for tomorrow at 10:00, and a fact for the Acme Bakery page, with Undo and Open Inbox buttons."></div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap part" aria-labelledby="brain">
+    <div class="split flip">
+      <div class="copy">
+        <h2 id="brain">A page for every person, project and decision.</h2>
+        <p class="lead">That&rsquo;s the second brain. Each page collects dated facts, so it becomes a history you can trust.</p>
+        <p>When something changes, the old line is crossed out, never lost, and MyBrain points out news that disagrees with what you wrote before. Projects keep their overview, business notes, engineering notes, specs, tasks and ideas together. Pages link to each other, and a graph shows how it all connects.</p>
+      </div>
+      <figure class="shot">
+        <div class="frame"><img src="images/mac-page.jpg" width="1600" height="1159" loading="lazy" alt="The Acme Bakery page on the Mac: a short description, then dated facts, with the old February deadline crossed out and the new March date below it, and links to related pages."></div>
+        <figcaption>Every fact is dated. The old deadline stays on record, crossed out.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="ask" id="ask" aria-labelledby="ask-title">
+    <div class="wrap split">
+      <div class="copy">
+        <span class="tag">New</span>
+        <h2 id="ask-title">Ask your brain.</h2>
+        <p class="lead" style="color:var(--night-ink)">Open Ask &mdash; its own tab on iPhone, right under Capture on the Mac &mdash; and type a question the way you&rsquo;d ask a colleague. MyBrain reads the pages that matter and gives you a short answer from your own notes, with the pages it came from so you can check.</p>
+        <ul class="promises">
+          <li><b>On your device.</b> Answers come from Apple&rsquo;s on-device model. Your question and your notes aren&rsquo;t sent anywhere to be answered.</li>
+          <li><b>Works offline.</b> On a train or a plane, it still answers.</li>
+          <li><b>No subscription, no AI fee.</b> The model is already part of your Apple device.</li>
+          <li><b>Honest when it doesn&rsquo;t know.</b> If your notes don&rsquo;t say, it tells you so instead of making something up.</li>
+        </ul>
+      </div>
+      <figure class="asked">
+        <div class="window" role="img" aria-label="Example: in Ask, the question When does Acme want the site live? gets the answer By March, from the Acme Bakery page, with related pages below.">
+          <div class="field"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>When does Acme want the site live?</div>
+          <div class="answer">
+            <h3>Answer</h3>
+            <p>By March. They moved it on 7 December; the earlier date was the end of February.</p>
+            <div class="sources"><span>Acme Bakery</span></div>
+            <div class="how">Answered on this Mac</div>
+          </div>
+          <div class="results">
+            <div><b>Related pages</b></div>
+            <div><b>Acme Bakery</b> &middot; Company</div>
+            <div><b>Bakery Website</b> &middot; Project</div>
+          </div>
+        </div>
+        <figcaption>An example from the sample notes: the answer, the page it came from, and related pages to read on.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap part" aria-labelledby="planner">
+    <div class="split">
+      <div class="copy">
+        <h2 id="planner">A planner you&rsquo;ll open every day.</h2>
+        <p class="lead">Your calendar, your tasks and your habits share one calm view of the day. Whatever you capture arrives here on its own.</p>
+        <dl class="days">
+          <div><dt>Today</dt><dd>Events, tasks, habits, journal and notes for the day.</dd></div>
+          <div><dt>Planner</dt><dd>The week in columns. Drag a task to another day.</dd></div>
+          <div><dt>Lists</dt><dd>Everything without a date, and a list per project.</dd></div>
+          <div><dt>Habits</dt><dd>Daily, weekly or on chosen days, with streaks.</dd></div>
+          <div><dt>Journal</dt><dd>A few lines each day. What you capture about your day is added for you.</dd></div>
+        </dl>
+      </div>
+      <figure class="shot ipad">
+        <div class="frame"><img src="images/ipad-today.jpg" width="1200" height="1600" loading="lazy" alt="MyBrain on iPad: Monday 7 December, with the sidebar on the left, the day's events and tasks in the middle, and habits, journal and notes on the right."></div>
+        <figcaption>On iPad too, with the same notes.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap part" aria-labelledby="files">
+    <div class="split flip">
+      <div class="copy">
+        <h2 id="files">Plain Markdown, in a folder you own.</h2>
+        <p class="lead">Every page is an ordinary text file. Open it in any editor, back it up however you like, and keep it if you ever stop using MyBrain.</p>
+        <p>Because they&rsquo;re just files, other tools can read them too. On the Mac, connect Claude and AI agents such as Claude Code read your notes for context before they start work, then add what they learn. You stop explaining your clients and projects to every tool. Version history keeps every change.</p>
+      </div>
+      <div class="files" role="img" aria-label="Part of a notes folder, and the Acme Bakery page as the plain Markdown file it is stored as.">
+<div class="tree">MyBrain/
+  wiki/
+    orgs/<b>acme-bakery.md</b>
+    people/sam-rivera.md
+    projects/bakery-site/index.md</div>
+<pre><span class="dim">---
+type: org
+aliases: [Acme]
+---</span>
+<span class="hd"># Acme Bakery</span>
+A neighbourhood bakery run by [[sam-rivera]].
+
+<span class="hd">## Facts</span>
+- 2026-11-12 — Sam Rivera is the main contact for the website
+- 2026-11-20 — <s>Want the new site live by the end of February</s>
+- 2026-12-02 — Budget approved for online ordering
+- 2026-12-07 — Now want the new site live by March</pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="privacy">
+    <div class="private">
+      <div>
+        <h2 id="privacy">Private by design.</h2>
+      </div>
+      <div>
+        <p class="big">No account. No server of ours. We collect no data, and nothing you write is sent to us.</p>
+        <p>Your notes live on your devices and in your own iCloud. Sorting and answers use the AI built into your Apple device, so there is no AI bill to pay. Read the <a href="privacy.html">privacy policy</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap close" aria-labelledby="get">
+    <h2 id="get">Coming soon to the App Store.</h2>
+    <p class="lead" style="max-width:52ch">One purchase for Mac, iPhone and iPad. Questions before then, or once you have it? We&rsquo;re happy to help.</p>
+    <div class="cta">
+      <span class="soon"><span><small>Coming soon to the</small><b>App Store</b></span></span>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:mybrain@manaba.co.uk">mybrain@manaba.co.uk</a>
+    </div>
+    <p class="needs">Needs macOS 27, iOS 27 or iPadOS 27. Automatic sorting and Ask your brain need Apple Intelligence; without it, captures wait in the Inbox for you to file, and everything else works as normal.</p>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap"><span>&copy; 2026 Manaba Ltd &middot; Screens show made-up sample notes.</span><span><a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy</a></span></div>
+</footer>
 </body>
 </html>
