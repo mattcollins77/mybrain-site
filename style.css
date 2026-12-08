@@ -1,0 +1,20 @@
+/* MyBrain document pages: the app's paper, ink and amber. */
+:root{--paper:#f7f4ee;--sheet:#fffdf9;--ink:#1f1d1a;--soft:#67635c;--line:#e6e0d5;--amber:#8f4e0e;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--paper:#1b1a18;--sheet:#262422;--ink:#ede9e1;--soft:#a39e96;--line:#38342f;--amber:#f0b060;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 -apple-system,BlinkMacSystemFont,"Inter","Helvetica Neue",Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:56px 24px 80px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600;margin-bottom:40px}
+.brand img{width:40px;height:40px;border-radius:10px}
+h1,h2{font-family:"Newsreader","New York","Iowan Old Style",Georgia,serif;font-weight:500;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:44px;line-height:1.08;margin:0}
+h1::after{content:"";display:block;width:48px;height:4px;border-radius:2px;background:var(--amber);margin-top:16px}
+h2{font-size:24px;margin:44px 0 8px}
+p,li{max-width:66ch}
+.meta{color:var(--soft);margin-top:18px}
+.lead{font-size:19px;margin-top:22px}
+ul{padding-left:1.2em}
+li{margin:6px 0}
+a{color:var(--amber)}
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-top:20px}
+footer{margin-top:56px;color:var(--soft);font-size:15px;border-top:1px solid var(--line);padding-top:18px}
